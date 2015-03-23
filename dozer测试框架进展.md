@@ -9,6 +9,7 @@
 
 2、TODO List：
 （1）项目一期：页面搭建，包含源类、目标类、map-id以及测试报告的页面配置和展示；DATE：2015-03-12
+（2）支持annotation的扫描测试配置
 
 3、BUG：
 （1）T instance = inputClass.getConstructor().newInstance();代码中该函数，仅支持默认构造器，如果javaBean中不含有默认构造方法，该函数执行会抛异常。
